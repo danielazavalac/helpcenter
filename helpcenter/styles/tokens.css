@@ -1,0 +1,49 @@
+/* Tokens scoped to the helpcenter prototype.
+ * Mirror the values used by the Taxfyle Website Design System
+ * (`src/components/design-system/tokens`). Light-theme only.
+ */
+
+:root {
+  /* Surface */
+  --hc-background: #ffffff;
+  --hc-foreground: #0a0a0a;
+  --hc-muted: #f4f4f5;
+  --hc-muted-foreground: #6b7280;
+  --hc-border: #e5e7eb;
+
+  /* Brand */
+  --hc-primary: #2563eb;        /* blue-600 */
+  --hc-primary-50: #eff6ff;
+  --hc-primary-100: #dbeafe;
+  --hc-primary-700: #1d4ed8;
+  --hc-primary-800: #1e40af;
+
+  --hc-sky-50: #f0f9ff;
+
+  /* Status */
+  --hc-success: #16a34a;
+  --hc-warning: #f59e0b;
+  --hc-danger: #dc2626;
+  --hc-danger-bg: #fef2f2;
+  --hc-danger-border: #fecaca;
+
+  /* Radius */
+  --hc-radius-sm: 0.375rem;
+  --hc-radius-md: 0.75rem;
+  --hc-radius-lg: 1rem;
+  --hc-radius-xl: 1.25rem;
+}
+
+/* Hero gradient parity with `bg-hero-gradient` from the DS */
+.hc-hero-gradient {
+  background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 60%, #ffffff 100%);
+}
+
+/* Subtle card hover */
+.hc-card-hover {
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+.hc-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.18);
+}
